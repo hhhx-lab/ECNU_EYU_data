@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-11-24T12:56:31+08:00",
+  "reviewed_at": "2026-12-10T15:25:40Z",
   "artifact_status": "experimental_unvalidated",
   "operator_approved": false,
   "formal_gate_status": "not_run_not_passed",
@@ -2318,6 +2318,62 @@
         "work_space/S2/03_experiments/13_nine_route_selected103_official_met/results/OFFICIAL_MEANS_648.csv",
         "work_space/S2/03_experiments/13_nine_route_selected103_official_met/results/PAIRED_ALL_2592.csv",
         "work_space/S2/03_experiments/13_nine_route_selected103_official_met/results/PAIRED_VS_ORIGINAL_E_576.csv"
+      ]
+    },
+    {
+      "path": "s2_rc_ce_fold0_20261203_handoff",
+      "description": "第0折五类普通交叉熵与逆频率加权交叉熵配对训练运行包；含 Dataset267 共享目录验收修复",
+      "kind": "experiment",
+      "state": "r2 CPU预检通过、冒烟因共享数据验收函数 KeyError 失败；r3 修复attempt的CPU预检4611126与冒烟4611127已释放并等待队列资源；正式CE/WCE训练未提交，待同一manifest下CPU门通过",
+      "reviewed_at": "2026-12-03T08:29:21Z",
+      "artifact_status": "experimental_unvalidated",
+      "operator_approved": false,
+      "formal_gate_status": "not_run_not_passed",
+      "evidence": [
+        "s2_rc_ce_fold0_20261203_handoff/交接说明.md",
+        "s2_rc_ce_fold0_20261203_handoff/template/runtime/launch_run.py",
+        "01_project_documents/05_maintenance/20261203_rcce_repair/REPORT.md",
+        "01_project_documents/05_maintenance/20261203_rcce_repair/evidence/SUBMISSION_stage1.json",
+        "01_project_documents/05_maintenance/20261203_rcce_repair/evidence/RELEASE_stage1.json"
+      ]
+    },
+    {
+      "path": "work_space/S2/03_experiments/16_rc_five_route_fixed103_met_20261202_r9_label_schema_fix",
+      "description": "R9五条RC路线fixed103 MET评估包及逐折P3来源、锁定test104成员隔离和历史标签摘要暴露审计",
+      "kind": "experiment",
+      "reviewed_at": "2026-12-08T10:51:58+00:00",
+      "state": "2026-12-08只读来源审计通过：25/25 RC route-fold marker记录与同折P3来源、环境、冻结spec、case-list和sampler一致；Dataset268五折中锁定test104病例/患者组/同患者扫描交集均0。历史lesion_pool对101/104测试病例有697条标签衍生摘要，故不称完全盲测。checkpoint文件未读取或重哈希，SHA仅作marker记录交叉匹配。",
+      "artifact_status": "experimental_unvalidated",
+      "operator_approved": false,
+      "formal_gate_status": "not_run_not_passed",
+      "evidence": [
+        "work_space/S2/03_experiments/16_rc_five_route_fixed103_met_20261202_r9_label_schema_fix/comparison/source_audit_20261208T103447Z/REPORT.md",
+        "work_space/S2/03_experiments/16_rc_five_route_fixed103_met_20261202_r9_label_schema_fix/comparison/source_audit_20261208T103447Z/REMOTE_SOURCE_AUDIT.json",
+        "work_space/S2/03_experiments/16_rc_five_route_fixed103_met_20261202_r9_label_schema_fix/comparison/source_audit_20261208T103447Z/LOCAL_OPERATION_RECEIPT.json",
+        "work_space/S2/03_experiments/16_rc_five_route_fixed103_met_20261202_r9_label_schema_fix/comparison/source_audit_20261208T103447Z/RC_FOLD_SOURCE_AUDIT.csv",
+        "work_space/S2/03_experiments/16_rc_five_route_fixed103_met_20261202_r9_label_schema_fix/comparison/source_audit_20261208T103447Z/RC_ROUTE_FOLD_SOURCE_AUDIT.csv",
+        "work_space/S2/03_experiments/16_rc_five_route_fixed103_met_20261202_r9_label_schema_fix/comparison/source_audit_20261208T103447Z/RC_RUN_WARMSTART_AUDIT.csv",
+        "work_space/S2/03_experiments/16_rc_five_route_fixed103_met_20261202_r9_label_schema_fix/comparison/source_audit_20261208T103447Z/RC_CASE_FOLD_MEMBERSHIP.csv",
+        "work_space/S2/03_experiments/16_rc_five_route_fixed103_met_20261202_r9_label_schema_fix/operator/pull_rc_source_audit_once.py",
+        "work_space/S2/03_experiments/16_rc_five_route_fixed103_met_20261202_r9_label_schema_fix/OPERATION_STATUS_20261203.md"
+      ]
+    },
+    {
+      "path": "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1",
+      "description": "锁定test104上五条RC五折、原始E与K1的统一推理和BraTS MET评分",
+      "kind": "experiment",
+      "reviewed_at": "2026-12-10T15:05:51Z",
+      "state": "远端来源和调度预检通过；10个Slurm作业held验收并释放，最终squeue/sacct快照10/10 PENDING。尚未开始推理/评分；27个checkpoint本体SHA/严格加载和520份输入文件验收待CPU准备作业。历史test104标签派生摘要暴露已披露，仅作一次性内部回顾性比较。",
+      "artifact_status": "experimental_unvalidated",
+      "operator_approved": false,
+      "formal_gate_status": "not_run_not_passed",
+      "evidence": [
+        "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1/PLAN.md",
+        "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1/STATUS_20261210.md",
+        "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1/EXECUTION_PLAN.json",
+        "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1/operator/precheck_20261210T145122791187Z/REMOTE_PRECHECK.json",
+        "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1/operator/submit_20261210T150006061790Z/SUBMISSION_RECEIPT.json",
+        "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1/operator/submit_20261210T150006061790Z/AFTER.json"
       ]
     }
   ],

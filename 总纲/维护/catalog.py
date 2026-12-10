@@ -18,6 +18,8 @@ ROOT = Path(__file__).resolve().parents[2]
 HOME = ROOT / "总纲"
 STATUS = dict(artifact_status="experimental_unvalidated", operator_approved=False,
               formal_gate_status="not_run_not_passed")
+EXPERIMENT_LAYOUT_DIRS = {"baselines", "comparison", "evidence", "manifests", "operator",
+                          "recovery", "runtime", "slurm", "tests"}
 FIELDS = ["path", "absolute_path", "kind", "module", "category", "unit", "description",
           "basis", "structure", "context_document", "size_bytes", "mtime_ns", "mode",
           "sha256", "inspection", "link_target"]
@@ -402,6 +404,7 @@ def verify(root=ROOT, home=HOME):
     registered = {u["path"] for u in config["units"] if u.get("kind") == "experiment"}
     unregistered = [r for r in dir_set if len(Path(r).parts) == 5
                     and Path(r).parts[:3] in {("work_space", "G1", "03_experiments"), ("work_space", "S2", "03_experiments")}
+                    and Path(r).name not in EXPERIMENT_LAYOUT_DIRS
                     and r not in registered]
     stored = json.loads((snap / "覆盖验收.json").read_text(encoding="utf-8"))["curated_source_sha256"]
     source_drift = [p for p, h in stored.items() if not (root / p).is_file() or digest(root / p) != h]
