@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-11T04:49:43Z",
+  "reviewed_at": "2026-12-11T07:58:56Z",
   "artifact_status": "experimental_unvalidated",
   "operator_approved": false,
   "formal_gate_status": "not_run_not_passed",
@@ -2362,8 +2362,8 @@
       "path": "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1",
       "description": "锁定test104上五条RC五折、原始E与K1的统一推理和BraTS MET评分",
       "kind": "experiment",
-      "reviewed_at": "2026-12-11T04:49:43Z",
-      "state": "10个Slurm作业COMPLETED 0:0且完整阶段标记通过。104例、61个患者组、27个checkpoint、2808份预测、每模型72项MET评分。418份轻量结果已拉回且SHA一致。K1的RC病灶Dice 0.5726和全实例F1 0.6026为七路最高；五条新路线中B0p的RC Dice最高，BL的RC全实例F1最高。历史标签派生摘要暴露已披露，作为一次性内部回顾性比较。",
+      "reviewed_at": "2026-12-11T07:55:26Z",
+      "state": "10个Slurm作业COMPLETED 0:0。104例、61个患者组、27个checkpoint和72项MET指标。418份轻量文件SHA一致，独立复算原始JSON到CSV的202176个逐例值和5832个汇总值一致。K1与原E的阳性检出及逐例F1一致，阴性误报1/79对3/79。RC Dice配对差值+0.03119，95%患者组区间[−0.00365,+0.07794]。已核实来源无test104病例或患者组重叠，历史标签统计已暴露。服务器会话超时，实际增强事件和体素级复评待核验。",
       "artifact_status": "experimental_unvalidated",
       "operator_approved": false,
       "formal_gate_status": "not_run_not_passed",
@@ -2376,7 +2376,10 @@
         "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1/operator/submit_20261210T150006061790Z/AFTER.json",
         "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1/operator/snapshot_20261211T041916794673Z/SNAPSHOT.json",
         "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1/operator/pull_20261211T044151719437Z/PULL_VALIDATION.json",
-        "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1/comparison/REPORT_20261211.md"
+        "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1/comparison/REPORT_20261211.md",
+        "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1/comparison/K1_AUDIT_20261211.md",
+        "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1/comparison/K1_AUDIT_20261211.json",
+        "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1/comparison/audit_k1_test104.py"
       ]
     }
   ],

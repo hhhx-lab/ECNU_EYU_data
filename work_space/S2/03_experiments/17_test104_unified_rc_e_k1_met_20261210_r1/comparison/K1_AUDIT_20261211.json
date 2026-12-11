@@ -1,0 +1,864 @@
+{
+  "membership": {
+    "Dataset263_train": {
+      "patient_overlap": 0,
+      "patients": 511,
+      "scan_overlap": 0,
+      "scans": 823
+    },
+    "Dataset263_val": {
+      "patient_overlap": 0,
+      "patients": 69,
+      "scan_overlap": 0,
+      "scans": 103
+    },
+    "Dataset264_train": {
+      "patient_overlap": 0,
+      "patients": 648,
+      "scan_overlap": 0,
+      "scans": 1035
+    },
+    "Dataset264_val": {
+      "patient_overlap": 0,
+      "patients": 69,
+      "scan_overlap": 0,
+      "scans": 103
+    },
+    "G1_dataset_membership.csv": {
+      "patient_overlap": 0,
+      "patients": 580,
+      "rows": 926,
+      "scan_overlap": 0,
+      "scans": 926
+    },
+    "G1_lesions.csv": {
+      "patient_overlap": 0,
+      "patients": 578,
+      "rows": 7403,
+      "scan_overlap": 0,
+      "scans": 901
+    },
+    "K1_empirical_target_counts": {
+      "patient_overlap": 0,
+      "patients": 648,
+      "scan_overlap": 0,
+      "scans": 1035
+    },
+    "K1_executed_validation": {
+      "patient_overlap": 0,
+      "patients": 69,
+      "scan_overlap": 0,
+      "scans": 103
+    },
+    "T2W_completion": {
+      "patient_overlap": 0,
+      "patients": 154,
+      "scan_overlap": 0,
+      "scans": 212
+    },
+    "fixed103_selection": {
+      "patient_overlap": 0,
+      "patients": 69,
+      "scan_overlap": 0,
+      "scans": 103
+    },
+    "historical_label_rows": {
+      "by_historical_split": {
+        "labelled": 481,
+        "locked_test": 216
+      },
+      "rows": 697,
+      "scans": 101
+    },
+    "selected_K1": {
+      "candidates": 7,
+      "ema_fg_dice": 0.7558480482075024,
+      "epoch": 175,
+      "sha256": "28e81950b675cd0f5ca26cc1509f9271b2fa827b524f379024b417c0a5402204"
+    }
+  },
+  "models": {
+    "B0_f0": {
+      "all_instance_f1_rc": {
+        "mean": 0.38119658119658123,
+        "n": 39
+      },
+      "large_instance_f1_rc": {
+        "mean": 0.12852564102564104,
+        "n": 104
+      },
+      "lesionwise_dsc_mean_rc": {
+        "mean": 0.4211689214410751,
+        "n": 23
+      },
+      "negative_scans_with_rc_prediction": 14,
+      "positive_only_instance_f1": 0.5946666666666667,
+      "positive_scans_detected": 18,
+      "rc_pooled_lesion_f1": 0.4186046511627907,
+      "rc_tp_fp_fn": [
+        18,
+        39,
+        11
+      ]
+    },
+    "B0_f1": {
+      "all_instance_f1_rc": {
+        "mean": 0.4166666666666667,
+        "n": 42
+      },
+      "large_instance_f1_rc": {
+        "mean": 0.1650641025641026,
+        "n": 104
+      },
+      "lesionwise_dsc_mean_rc": {
+        "mean": 0.5042200272520327,
+        "n": 23
+      },
+      "negative_scans_with_rc_prediction": 17,
+      "positive_only_instance_f1": 0.7,
+      "positive_scans_detected": 20,
+      "rc_pooled_lesion_f1": 0.5263157894736842,
+      "rc_tp_fp_fn": [
+        20,
+        27,
+        9
+      ]
+    },
+    "B0_f2": {
+      "all_instance_f1_rc": {
+        "mean": 0.3321995464852608,
+        "n": 42
+      },
+      "large_instance_f1_rc": {
+        "mean": 0.1137820512820513,
+        "n": 104
+      },
+      "lesionwise_dsc_mean_rc": {
+        "mean": 0.3629921002512102,
+        "n": 23
+      },
+      "negative_scans_with_rc_prediction": 17,
+      "positive_only_instance_f1": 0.5580952380952381,
+      "positive_scans_detected": 17,
+      "rc_pooled_lesion_f1": 0.37362637362637363,
+      "rc_tp_fp_fn": [
+        17,
+        45,
+        12
+      ]
+    },
+    "B0_f3": {
+      "all_instance_f1_rc": {
+        "mean": 0.38257575757575757,
+        "n": 44
+      },
+      "large_instance_f1_rc": {
+        "mean": 0.1362179487179487,
+        "n": 104
+      },
+      "lesionwise_dsc_mean_rc": {
+        "mean": 0.45677399494711324,
+        "n": 23
+      },
+      "negative_scans_with_rc_prediction": 19,
+      "positive_only_instance_f1": 0.6733333333333333,
+      "positive_scans_detected": 18,
+      "rc_pooled_lesion_f1": 0.4044943820224719,
+      "rc_tp_fp_fn": [
+        18,
+        42,
+        11
+      ]
+    },
+    "B0_f4": {
+      "all_instance_f1_rc": {
+        "mean": 0.375968992248062,
+        "n": 43
+      },
+      "large_instance_f1_rc": {
+        "mean": 0.12820512820512822,
+        "n": 104
+      },
+      "lesionwise_dsc_mean_rc": {
+        "mean": 0.4293088559384832,
+        "n": 23
+      },
+      "negative_scans_with_rc_prediction": 18,
+      "positive_only_instance_f1": 0.6466666666666667,
+      "positive_scans_detected": 19,
+      "rc_pooled_lesion_f1": 0.3838383838383838,
+      "rc_tp_fp_fn": [
+        19,
+        51,
+        10
+      ]
+    },
+    "B0p_f0": {
+      "all_instance_f1_rc": {
+        "mean": 0.42510121457489874,
+        "n": 38
+      },
+      "large_instance_f1_rc": {
+        "mean": 0.14250493096646943,
+        "n": 104
+      },
+      "lesionwise_dsc_mean_rc": {
+        "mean": 0.4676646625328626,
+        "n": 23
+      },
+      "negative_scans_with_rc_prediction": 13,
+      "positive_only_instance_f1": 0.6461538461538461,
+      "positive_scans_detected": 18,
+      "rc_pooled_lesion_f1": 0.43373493975903615,
+      "rc_tp_fp_fn": [
+        18,
+        36,
+        11
+      ]
+    },
+    "B0p_f1": {
+      "all_instance_f1_rc": {
+        "mean": 0.4297297297297297,
+        "n": 37
+      },
+      "large_instance_f1_rc": {
+        "mean": 0.1560897435897436,
+        "n": 104
+      },
+      "lesionwise_dsc_mean_rc": {
+        "mean": 0.5012094884422129,
+        "n": 23
+      },
+      "negative_scans_with_rc_prediction": 12,
+      "positive_only_instance_f1": 0.636,
+      "positive_scans_detected": 18,
+      "rc_pooled_lesion_f1": 0.47368421052631576,
+      "rc_tp_fp_fn": [
+        18,
+        29,
+        11
+      ]
+    },
+    "B0p_f2": {
+      "all_instance_f1_rc": {
+        "mean": 0.3906048906048906,
+        "n": 37
+      },
+      "large_instance_f1_rc": {
+        "mean": 0.1233974358974359,
+        "n": 104
+      },
+      "lesionwise_dsc_mean_rc": {
+        "mean": 0.3831209076762953,
+        "n": 23
+      },
+      "negative_scans_with_rc_prediction": 12,
+      "positive_only_instance_f1": 0.5780952380952381,
+      "positive_scans_detected": 17,
+      "rc_pooled_lesion_f1": 0.41975308641975306,
+      "rc_tp_fp_fn": [
+        17,
+        35,
+        12
+      ]
+    },
+    "B0p_f3": {
+      "all_instance_f1_rc": {
+        "mean": 0.3682170542635659,
+        "n": 43
+      },
+      "large_instance_f1_rc": {
+        "mean": 0.14583333333333331,
+        "n": 104
+      },
+      "lesionwise_dsc_mean_rc": {
+        "mean": 0.4797706703464429,
+        "n": 23
+      },
+      "negative_scans_with_rc_prediction": 18,
+      "positive_only_instance_f1": 0.6333333333333333,
+      "positive_scans_detected": 18,
+      "rc_pooled_lesion_f1": 0.4090909090909091,
+      "rc_tp_fp_fn": [
+        18,
+        41,
+        11
+      ]
+    },
+    "B0p_f4": {
+      "all_instance_f1_rc": {
+        "mean": 0.41203703703703703,
+        "n": 36
+      },
+      "large_instance_f1_rc": {
+        "mean": 0.12820512820512822,
+        "n": 104
+      },
+      "lesionwise_dsc_mean_rc": {
+        "mean": 0.3810465585058316,
+        "n": 23
+      },
+      "negative_scans_with_rc_prediction": 11,
+      "positive_only_instance_f1": 0.5933333333333334,
+      "positive_scans_detected": 18,
+      "rc_pooled_lesion_f1": 0.43373493975903615,
+      "rc_tp_fp_fn": [
+        18,
+        36,
+        11
+      ]
+    },
+    "BL_f0": {
+      "all_instance_f1_rc": {
+        "mean": 0.4715821812596006,
+        "n": 31
+      },
+      "large_instance_f1_rc": {
+        "mean": 0.12774725274725277,
+        "n": 104
+      },
+      "lesionwise_dsc_mean_rc": {
+        "mean": 0.43029920555561396,
+        "n": 23
+      },
+      "negative_scans_with_rc_prediction": 6,
+      "positive_only_instance_f1": 0.5847619047619047,
+      "positive_scans_detected": 16,
+      "rc_pooled_lesion_f1": 0.5333333333333333,
+      "rc_tp_fp_fn": [
+        16,
+        15,
+        13
+      ]
+    },
+    "BL_f1": {
+      "all_instance_f1_rc": {
+        "mean": 0.5177083333333333,
+        "n": 32
+      },
+      "large_instance_f1_rc": {
+        "mean": 0.14262820512820512,
+        "n": 104
+      },
+      "lesionwise_dsc_mean_rc": {
+        "mean": 0.43003332245450193,
+        "n": 23
+      },
+      "negative_scans_with_rc_prediction": 7,
+      "positive_only_instance_f1": 0.6626666666666666,
+      "positive_scans_detected": 20,
+      "rc_pooled_lesion_f1": 0.5882352941176471,
+      "rc_tp_fp_fn": [
+        20,
+        19,
+        9
+      ]
+    },
+    "BL_f2": {
+      "all_instance_f1_rc": {
+        "mean": 0.4698924731182796,
+        "n": 31
+      },
+      "large_instance_f1_rc": {
+        "mean": 0.1137820512820513,
+        "n": 104
+      },
+      "lesionwise_dsc_mean_rc": {
+        "mean": 0.37384124268915975,
+        "n": 23
+      },
+      "negative_scans_with_rc_prediction": 6,
+      "positive_only_instance_f1": 0.5826666666666667,
+      "positive_scans_detected": 17,
+      "rc_pooled_lesion_f1": 0.5074626865671642,
+      "rc_tp_fp_fn": [
+        17,
+        21,
+        12
+      ]
+    },
+    "BL_f3": {
+      "all_instance_f1_rc": {
+        "mean": 0.47311827956989244,
+        "n": 31
+      },
+      "large_instance_f1_rc": {
+        "mean": 0.10897435897435898,
+        "n": 104
+      },
+      "lesionwise_dsc_mean_rc": {
+        "mean": 0.3960111170961003,
+        "n": 23
+      },
+      "negative_scans_with_rc_prediction": 6,
+      "positive_only_instance_f1": 0.5866666666666667,
+      "positive_scans_detected": 16,
+      "rc_pooled_lesion_f1": 0.5614035087719298,
+      "rc_tp_fp_fn": [
+        16,
+        12,
+        13
+      ]
+    },
+    "BL_f4": {
+      "all_instance_f1_rc": {
+        "mean": 0.45959595959595956,
+        "n": 33
+      },
+      "large_instance_f1_rc": {
+        "mean": 0.12820512820512822,
+        "n": 104
+      },
+      "lesionwise_dsc_mean_rc": {
+        "mean": 0.4010864585238837,
+        "n": 23
+      },
+      "negative_scans_with_rc_prediction": 8,
+      "positive_only_instance_f1": 0.6066666666666667,
+      "positive_scans_detected": 17,
+      "rc_pooled_lesion_f1": 0.5483870967741935,
+      "rc_tp_fp_fn": [
+        17,
+        16,
+        12
+      ]
+    },
+    "BUL_f0": {
+      "all_instance_f1_rc": {
+        "mean": 0.41904761904761906,
+        "n": 35
+      },
+      "large_instance_f1_rc": {
+        "mean": 0.12980769230769232,
+        "n": 104
+      },
+      "lesionwise_dsc_mean_rc": {
+        "mean": 0.4306718211271515,
+        "n": 23
+      },
+      "negative_scans_with_rc_prediction": 10,
+      "positive_only_instance_f1": 0.5866666666666667,
+      "positive_scans_detected": 16,
+      "rc_pooled_lesion_f1": 0.5,
+      "rc_tp_fp_fn": [
+        16,
+        19,
+        13
+      ]
+    },
+    "BUL_f1": {
+      "all_instance_f1_rc": {
+        "mean": 0.5147058823529411,
+        "n": 34
+      },
+      "large_instance_f1_rc": {
+        "mean": 0.17147435897435898,
+        "n": 104
+      },
+      "lesionwise_dsc_mean_rc": {
+        "mean": 0.5482140164881697,
+        "n": 23
+      },
+      "negative_scans_with_rc_prediction": 9,
+      "positive_only_instance_f1": 0.7,
+      "positive_scans_detected": 19,
+      "rc_pooled_lesion_f1": 0.5428571428571428,
+      "rc_tp_fp_fn": [
+        19,
+        22,
+        10
+      ]
+    },
+    "BUL_f2": {
+      "all_instance_f1_rc": {
+        "mean": 0.37142857142857144,
+        "n": 35
+      },
+      "large_instance_f1_rc": {
+        "mean": 0.1185897435897436,
+        "n": 104
+      },
+      "lesionwise_dsc_mean_rc": {
+        "mean": 0.3834458990296265,
+        "n": 23
+      },
+      "negative_scans_with_rc_prediction": 10,
+      "positive_only_instance_f1": 0.52,
+      "positive_scans_detected": 14,
+      "rc_pooled_lesion_f1": 0.45161290322580644,
+      "rc_tp_fp_fn": [
+        14,
+        19,
+        15
+      ]
+    },
+    "BUL_f3": {
+      "all_instance_f1_rc": {
+        "mean": 0.45151515151515154,
+        "n": 33
+      },
+      "large_instance_f1_rc": {
+        "mean": 0.12179487179487179,
+        "n": 104
+      },
+      "lesionwise_dsc_mean_rc": {
+        "mean": 0.41078435254411355,
+        "n": 23
+      },
+      "negative_scans_with_rc_prediction": 8,
+      "positive_only_instance_f1": 0.596,
+      "positive_scans_detected": 17,
+      "rc_pooled_lesion_f1": 0.5151515151515151,
+      "rc_tp_fp_fn": [
+        17,
+        20,
+        12
+      ]
+    },
+    "BUL_f4": {
+      "all_instance_f1_rc": {
+        "mean": 0.4191919191919192,
+        "n": 33
+      },
+      "large_instance_f1_rc": {
+        "mean": 0.1266025641025641,
+        "n": 104
+      },
+      "lesionwise_dsc_mean_rc": {
+        "mean": 0.3991823552973376,
+        "n": 23
+      },
+      "negative_scans_with_rc_prediction": 8,
+      "positive_only_instance_f1": 0.5533333333333333,
+      "positive_scans_detected": 15,
+      "rc_pooled_lesion_f1": 0.5,
+      "rc_tp_fp_fn": [
+        15,
+        16,
+        14
+      ]
+    },
+    "BU_f0": {
+      "all_instance_f1_rc": {
+        "mean": 0.36585365853658536,
+        "n": 41
+      },
+      "large_instance_f1_rc": {
+        "mean": 0.14743589743589744,
+        "n": 104
+      },
+      "lesionwise_dsc_mean_rc": {
+        "mean": 0.456554974192149,
+        "n": 23
+      },
+      "negative_scans_with_rc_prediction": 16,
+      "positive_only_instance_f1": 0.6,
+      "positive_scans_detected": 17,
+      "rc_pooled_lesion_f1": 0.44155844155844154,
+      "rc_tp_fp_fn": [
+        17,
+        31,
+        12
+      ]
+    },
+    "BU_f1": {
+      "all_instance_f1_rc": {
+        "mean": 0.41833333333333333,
+        "n": 40
+      },
+      "large_instance_f1_rc": {
+        "mean": 0.1576923076923077,
+        "n": 104
+      },
+      "lesionwise_dsc_mean_rc": {
+        "mean": 0.5035971964904998,
+        "n": 23
+      },
+      "negative_scans_with_rc_prediction": 15,
+      "positive_only_instance_f1": 0.6693333333333333,
+      "positive_scans_detected": 20,
+      "rc_pooled_lesion_f1": 0.425531914893617,
+      "rc_tp_fp_fn": [
+        20,
+        45,
+        9
+      ]
+    },
+    "BU_f2": {
+      "all_instance_f1_rc": {
+        "mean": 0.29325396825396827,
+        "n": 42
+      },
+      "large_instance_f1_rc": {
+        "mean": 0.10416666666666667,
+        "n": 104
+      },
+      "lesionwise_dsc_mean_rc": {
+        "mean": 0.34979606277101205,
+        "n": 23
+      },
+      "negative_scans_with_rc_prediction": 17,
+      "positive_only_instance_f1": 0.49266666666666664,
+      "positive_scans_detected": 16,
+      "rc_pooled_lesion_f1": 0.3368421052631579,
+      "rc_tp_fp_fn": [
+        16,
+        50,
+        13
+      ]
+    },
+    "BU_f3": {
+      "all_instance_f1_rc": {
+        "mean": 0.3716049382716049,
+        "n": 45
+      },
+      "large_instance_f1_rc": {
+        "mean": 0.13514957264957264,
+        "n": 104
+      },
+      "lesionwise_dsc_mean_rc": {
+        "mean": 0.4617752308178034,
+        "n": 23
+      },
+      "negative_scans_with_rc_prediction": 20,
+      "positive_only_instance_f1": 0.6688888888888889,
+      "positive_scans_detected": 20,
+      "rc_pooled_lesion_f1": 0.34782608695652173,
+      "rc_tp_fp_fn": [
+        20,
+        66,
+        9
+      ]
+    },
+    "BU_f4": {
+      "all_instance_f1_rc": {
+        "mean": 0.36046511627906974,
+        "n": 43
+      },
+      "large_instance_f1_rc": {
+        "mean": 0.1233974358974359,
+        "n": 104
+      },
+      "lesionwise_dsc_mean_rc": {
+        "mean": 0.40453118327908866,
+        "n": 23
+      },
+      "negative_scans_with_rc_prediction": 18,
+      "positive_only_instance_f1": 0.62,
+      "positive_scans_detected": 19,
+      "rc_pooled_lesion_f1": 0.3877551020408163,
+      "rc_tp_fp_fn": [
+        19,
+        50,
+        10
+      ]
+    },
+    "K1_f0": {
+      "all_instance_f1_rc": {
+        "mean": 0.6025641025641025,
+        "n": 26
+      },
+      "large_instance_f1_rc": {
+        "mean": 0.15384615384615385,
+        "n": 104
+      },
+      "lesionwise_dsc_mean_rc": {
+        "mean": 0.572592917612458,
+        "n": 23
+      },
+      "mean_matched_rc_lesion_dice": 0.8231023190679084,
+      "negative_scans_with_rc_prediction": 1,
+      "positive_only_instance_f1": 0.6266666666666666,
+      "positive_scans_detected": 16,
+      "rc_pooled_lesion_f1": 0.6956521739130435,
+      "rc_tp_fp_fn": [
+        16,
+        1,
+        13
+      ]
+    },
+    "original_E_f0": {
+      "all_instance_f1_rc": {
+        "mean": 0.5595238095238095,
+        "n": 28
+      },
+      "large_instance_f1_rc": {
+        "mean": 0.15384615384615385,
+        "n": 104
+      },
+      "lesionwise_dsc_mean_rc": {
+        "mean": 0.5414008444785962,
+        "n": 23
+      },
+      "mean_matched_rc_lesion_dice": 0.778263713937982,
+      "negative_scans_with_rc_prediction": 3,
+      "positive_only_instance_f1": 0.6266666666666666,
+      "positive_scans_detected": 16,
+      "rc_pooled_lesion_f1": 0.6530612244897959,
+      "rc_tp_fp_fn": [
+        16,
+        4,
+        13
+      ]
+    }
+  },
+  "paired_deltas": {
+    "et_dice": {
+      "bootstrap95": [
+        -0.016450445443419986,
+        0.034514670967258264
+      ],
+      "delta": 0.0090230265019922,
+      "largest_patient_net_gain_fraction": 0.533624127565432,
+      "largest_patient_scan_count": 1,
+      "leave_one_patient_out_range": [
+        0.004253862311832784,
+        0.013950154163963566
+      ],
+      "paired_scans": 93,
+      "patient_equal_delta": 0.00830168008480238,
+      "patient_groups": 61,
+      "wins_ties_losses": [
+        47,
+        9,
+        37
+      ]
+    },
+    "rc_dice": {
+      "bootstrap95": [
+        -0.0036461564836519633,
+        0.0779425210046537
+      ],
+      "delta": 0.031192073133861853,
+      "largest_patient_net_gain_fraction": 0.8521256318113059,
+      "largest_patient_scan_count": 4,
+      "leave_one_patient_out_range": [
+        0.005583562445515967,
+        0.03757270137330453
+      ],
+      "paired_scans": 23,
+      "patient_equal_delta": 0.018253498752798795,
+      "patient_groups": 10,
+      "wins_ties_losses": [
+        10,
+        7,
+        6
+      ]
+    },
+    "rc_f1_common": {
+      "bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "delta": 0.0,
+      "largest_patient_net_gain_fraction": null,
+      "largest_patient_scan_count": null,
+      "leave_one_patient_out_range": [
+        0.0,
+        0.0
+      ],
+      "paired_scans": 26,
+      "patient_equal_delta": 0.0,
+      "patient_groups": 11,
+      "wins_ties_losses": [
+        0,
+        26,
+        0
+      ]
+    },
+    "rc_f1_positive": {
+      "bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "delta": 0.0,
+      "largest_patient_net_gain_fraction": null,
+      "largest_patient_scan_count": null,
+      "leave_one_patient_out_range": [
+        0.0,
+        0.0
+      ],
+      "paired_scans": 25,
+      "patient_equal_delta": 0.0,
+      "patient_groups": 10,
+      "wins_ties_losses": [
+        0,
+        25,
+        0
+      ]
+    },
+    "tc_dice": {
+      "bootstrap95": [
+        -0.012693877333575855,
+        0.030588640609865627
+      ],
+      "delta": 0.009218091620535652,
+      "largest_patient_net_gain_fraction": 0.5144890496229598,
+      "largest_patient_scan_count": 1,
+      "leave_one_patient_out_range": [
+        0.0045236079117720015,
+        0.014839720618317504
+      ],
+      "paired_scans": 94,
+      "patient_equal_delta": 0.009925486664864768,
+      "patient_groups": 61,
+      "wins_ties_losses": [
+        49,
+        9,
+        36
+      ]
+    },
+    "wt_dice": {
+      "bootstrap95": [
+        -0.013475536799196752,
+        0.02943853801942171
+      ],
+      "delta": 0.007963829215944115,
+      "largest_patient_net_gain_fraction": 0.5466192534164431,
+      "largest_patient_scan_count": 1,
+      "leave_one_patient_out_range": [
+        0.0036486536443843557,
+        0.013706325821251752
+      ],
+      "paired_scans": 96,
+      "patient_equal_delta": 0.012761102052411485,
+      "patient_groups": 61,
+      "wins_ties_losses": [
+        44,
+        8,
+        44
+      ]
+    }
+  },
+  "rc_detection_disagreement": {
+    "both_detected": 16,
+    "both_flagged_negative": 1,
+    "byte_identical_k1_e_predictions": 11,
+    "matched_rc_reference_signature_changes": 0,
+    "only_e_detected": 0,
+    "only_e_flagged_negative": 2,
+    "only_k1_detected": 0,
+    "only_k1_flagged_negative": 0,
+    "rc_positive_patient_groups": 10,
+    "rc_positive_scans": 25
+  },
+  "verification": {
+    "case_metric_values": 202176,
+    "fixed103_test104_compressed_file_sha": {
+      "input": {
+        "cross_cohort_exact_sha_matches": 0,
+        "fixed103_distinct_shas": 412,
+        "test104_distinct_shas": 416
+      },
+      "reference": {
+        "cross_cohort_exact_sha_matches": 0,
+        "fixed103_distinct_shas": 100,
+        "test104_distinct_shas": 104
+      }
+    },
+    "max_absolute_error": 1.1368683772161603e-13,
+    "reference_case_region_signatures": 416,
+    "summary_metric_values": 5832,
+    "transfer_files": 418
+  }
+}
