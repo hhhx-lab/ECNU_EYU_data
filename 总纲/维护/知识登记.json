@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-10T15:36:12Z",
+  "reviewed_at": "2026-12-11T04:49:43Z",
   "artifact_status": "experimental_unvalidated",
   "operator_approved": false,
   "formal_gate_status": "not_run_not_passed",
@@ -2362,8 +2362,8 @@
       "path": "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1",
       "description": "锁定test104上五条RC五折、原始E与K1的统一推理和BraTS MET评分",
       "kind": "experiment",
-      "reviewed_at": "2026-12-10T15:05:51Z",
-      "state": "远端来源和调度预检通过；10个Slurm作业held验收并释放，最终squeue/sacct快照10/10 PENDING。尚未开始推理/评分；27个checkpoint本体SHA/严格加载和520份输入文件验收待CPU准备作业。历史test104标签派生摘要暴露已披露，仅作一次性内部回顾性比较。",
+      "reviewed_at": "2026-12-11T04:49:43Z",
+      "state": "10个Slurm作业COMPLETED 0:0且完整阶段标记通过。104例、61个患者组、27个checkpoint、2808份预测、每模型72项MET评分。418份轻量结果已拉回且SHA一致。K1的RC病灶Dice 0.5726和全实例F1 0.6026为七路最高；五条新路线中B0p的RC Dice最高，BL的RC全实例F1最高。历史标签派生摘要暴露已披露，作为一次性内部回顾性比较。",
       "artifact_status": "experimental_unvalidated",
       "operator_approved": false,
       "formal_gate_status": "not_run_not_passed",
@@ -2373,7 +2373,10 @@
         "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1/EXECUTION_PLAN.json",
         "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1/operator/precheck_20261210T145122791187Z/REMOTE_PRECHECK.json",
         "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1/operator/submit_20261210T150006061790Z/SUBMISSION_RECEIPT.json",
-        "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1/operator/submit_20261210T150006061790Z/AFTER.json"
+        "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1/operator/submit_20261210T150006061790Z/AFTER.json",
+        "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1/operator/snapshot_20261211T041916794673Z/SNAPSHOT.json",
+        "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1/operator/pull_20261211T044151719437Z/PULL_VALIDATION.json",
+        "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1/comparison/REPORT_20261211.md"
       ]
     }
   ],
