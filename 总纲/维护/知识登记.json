@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-11T08:46:36Z",
+  "reviewed_at": "2026-12-11T12:55:24Z",
   "artifact_status": "experimental_unvalidated",
   "operator_approved": false,
   "formal_gate_status": "not_run_not_passed",
@@ -2362,8 +2362,8 @@
       "path": "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1",
       "description": "锁定test104上五条RC五折、原始E与K1的统一推理和BraTS MET评分",
       "kind": "experiment",
-      "reviewed_at": "2026-12-11T08:46:36Z",
-      "state": "10个Slurm作业COMPLETED 0:0。104例、61个患者组、27个checkpoint和72项MET指标。418份轻量文件SHA一致，独立复算原始JSON到CSV的202176个逐例值和5832个汇总值一致。K1与原E的阳性检出及逐例F1一致，阴性误报1/79对3/79，原E额外两例属于同一患者组。RC Dice配对差值+0.03119，95%患者组区间[−0.00365,+0.07794]。已核实来源无test104病例或患者组重叠，历史标签统计已暴露。再次核查的aTrust分流及SSH认证通过，远端命令和SFTP超时，增强事件和体素级复评待核验。",
+      "reviewed_at": "2026-12-11T12:55:24Z",
+      "state": "10个Slurm作业COMPLETED 0:0。104例、61个患者组、27个checkpoint和72项MET指标。418份轻量文件SHA一致，独立复算原始JSON到CSV的202176个逐例值和5832个汇总值一致。K1与原E的阳性检出及逐例F1一致，阴性误报1/79对3/79，原E额外两例属于同一患者组。RC Dice配对差值+0.03119，95%患者组区间[−0.00365,+0.07794]。晚间服务器重验22份评分及合同文件、312份掩膜和两份权重SHA。两段K1日志按最终权重衔接共87500条、12053次成功增强，目标和供体与test104的病例与患者组交集为零。6例两路共12对掩膜独立重算RC病灶Dice、全实例F1与计数一致。历史标签摘要暴露，跨集体素去重与104例全量掩膜重评待核验。",
       "artifact_status": "experimental_unvalidated",
       "operator_approved": false,
       "formal_gate_status": "not_run_not_passed",
@@ -2379,6 +2379,7 @@
         "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1/comparison/REPORT_20261211.md",
         "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1/comparison/K1_AUDIT_20261211.md",
         "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1/comparison/K1_AUDIT_20261211.json",
+        "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1/comparison/K1_SERVER_READ_20261211.json",
         "work_space/S2/03_experiments/17_test104_unified_rc_e_k1_met_20261210_r1/comparison/audit_k1_test104.py"
       ]
     }
