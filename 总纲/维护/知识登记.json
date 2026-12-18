@@ -1,9 +1,20 @@
 {
-  "reviewed_at": "2026-12-11T12:55:24Z",
+  "reviewed_at": "2026-12-18T16:55:23Z",
   "artifact_status": "experimental_unvalidated",
   "operator_approved": false,
   "formal_gate_status": "not_run_not_passed",
   "units": [
+    {
+      "path": "02_reference_materials/06_external_mets_datasets",
+      "description": "脑转移瘤 MRI 外部测试公开数据调研及病例来源交叉核对",
+      "kind": "reference",
+      "reviewed_at": "2026-12-18T16:55:23Z",
+      "artifact_status": "experimental_unvalidated",
+      "operator_approved": false,
+      "formal_gate_status": "not_run_not_passed",
+      "state": "2026沿用2025，179验证无公开GT，75多标注者队列未核到发放清单。BrainMVP 2023清单238/238病例键、MIC-DKFZ 2024五折650/652扫描键、Yale 195/200患者组命中本地QC后总池。PROTEAS v5 40人优先预审ET/TC/WT、无RC；MOLAB补充。UCSD 300人中59人有切除史，1065检查四序列标Yes，与赛事同源未排重、实际RC掩膜未验收。BCBM公开仅T1增强；ReMIND两个有既往RC分割索引的转移瘤病例同次无T1平扫记录。未确认独立四区MET队列。仅文档、公开元数据与本地清单，无影像/权重下载、SSH、作业或评分。",
+      "evidence": ["02_reference_materials/06_external_mets_datasets/REPORT.md"]
+    },
     {
       "path": "01_project_documents/05_maintenance/20261124_rc_noshm_retry",
       "description": "11月12日RC NOSHM失败的17折按冻结提交器排除旧失败节点后首次重排及即时队列核验",
